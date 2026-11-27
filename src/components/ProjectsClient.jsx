@@ -17,7 +17,7 @@ export default function ProjectsClient() {
       location: 'Tersan Shipyard / Yalova',
       description: 'Tersane operasyonları kapsamında gerçekleştirilen bu projede; gemi saclarının korozyon durumları, çürümeler ve kritik yapısal kalınlık kayıpları su altı NDT ekipmanlarıyla yerinde tespit edilerek klas kuruluşlarının onayına sunulmuştur.',
       imagePlaceholder: '/images/yalova-ndt-kalinlik olcumleri-yapisal sorvey.jpeg',
-      youtubeId: 'null' //YOUTUBE_VIDEO_ID
+      youtubeId: 'null' //YOUTUBE_VIDEO_ID orn: Kp07VOmXRaI
     },
     {
       id: 2,
@@ -27,7 +27,7 @@ export default function ProjectsClient() {
       location: 'Aliağa / İzmir',
       description: 'İzmir Aliağa tersane bölgesinde yürütülen bu operasyonda; deniz tabanındaki veya gemi altyapısındaki hatlar için sızdırmaz ve yüksek mukavemetli su altı kesimi kusursuz bir şekilde tamamlanmıştır.',
       imagePlaceholder: '/images/izmir-su-alti-kesim.jpeg',
-      youtubeId: 'Kp07VOmXRaI'
+      youtubeId: 'null' //*
     },
     {
       id: 3,
@@ -47,7 +47,7 @@ export default function ProjectsClient() {
       location: 'Ortakent / Bodrum',
       description: 'Endüstriyel su altı mühendisliği standartlarına uygun olarak gerçekleştirilen bu projede; akış hatlarının su altı kaynak entegrasyonu, sızdırmazlık testleri ve güvenli montaj süreçleri profesyonel ekipmanlarla sahada başarıyla icra edilmiştir.',
       imagePlaceholder: '/images/bodrum-otel-boru-hatti-onarimi.jpeg',
-      youtubeId: 'Kp07VOmXRaI'
+      youtubeId: 'null' //*
     },
     {
       id: 5,
@@ -57,7 +57,7 @@ export default function ProjectsClient() {
       location: 'Sahil Tesisleri / Ayvalık',
       description: 'Balıkesir Ayvalık\'ta fırtına nedeniyle hasar gören ve batık durumdaki teknenin su altı kurtarma ve çekim çalışmaları tamamlandı.',
       imagePlaceholder: '/images/ayvalik-batik-tekne.jpeg',
-      youtubeId: 'Kp07VOmXRaI'
+      youtubeId: 'null' //*
     },
     {
       id: 6,
@@ -77,7 +77,7 @@ export default function ProjectsClient() {
       location: 'Tersan Shipyard / Yalova',
       description: 'Yalova Tersan bölgesinde gerçekleştirilen bu operasyonda; gemi pervanesinin kavitasyon, aşınma ve deformasyon kontrolleri titizlikle yapılmış, yakıt verimliliğini ve hidrodinamik performansı artırmak amacıyla su altı polisaj (parlatma) işlemi başarıyla tamamlanmıştır.',
       imagePlaceholder: '/images/yalova-pervane-kontrol-polish.jpeg',
-      youtubeId: 'Kp07VOmXRaI'
+      youtubeId: 'null' //*
     },
     {
       id: 8,
@@ -87,7 +87,7 @@ export default function ProjectsClient() {
       location: 'Tersan Shipyard / Yalova',
       description: 'Ağır gemi inşası ve bakım süreçlerinin bir parçası olarak yürütülen bu çalışmada; uluslararası denizcilik ve sınıflandırma kurallarına uygun yapısal sac onarımı, güçlendirme ve sızdırmazlık kaynak işlemleri güvenle icra edilmiştir.',
       imagePlaceholder: '/images/yalova-tersane-bakim-onarim.jpeg',
-      youtubeId: 'Kp07VOmXRaI'
+      youtubeId: 'null' //*
     },
     {
       id: 9,
@@ -97,7 +97,7 @@ export default function ProjectsClient() {
       location: 'Ortakent / Bodrum',
       description: 'Denizcilik altyapısı ve bağlama sistemlerinin bakımı kapsamında yürütülen bu çalışmada; yıpranan veya sabitlenmesi gereken metal parçalar, kancalar ve zincir hatları yerinde su altı kaynak teknikleriyle güvenle sağlamlaştırılmıştır.',
       imagePlaceholder: '/images/bodrum-su-alti-kaynak.jpeg',
-      youtubeId: 'Kp07VOmXRaI'
+      youtubeId: 'null' //*
     }
   ];
 
