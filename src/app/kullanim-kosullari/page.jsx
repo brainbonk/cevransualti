@@ -21,7 +21,7 @@ export default function TermsOfUsePage() {
           <section className="space-y-2">
             <h2 className="text-xl font-bold text-white">1. Genel Hükümler</h2>
             <p>
-              Bu web sitesini (tarikcevran.com) ziyaret ederek veya kullanarak aşağıdaki koşulları kabul etmiş sayılırsınız. Bu koşulları kabul etmiyorsanız lütfen siteyi kullanmayınız.
+              Bu web sitesini (cevransualti.com) ziyaret ederek veya kullanarak aşağıdaki koşulları kabul etmiş sayılırsınız. Bu koşulları kabul etmiyorsanız lütfen siteyi kullanmayınız.
             </p>
           </section>
 

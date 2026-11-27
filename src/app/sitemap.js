@@ -1,7 +1,6 @@
 export default async function sitemap() {
-  const baseUrl = 'https://tarikcevran.com';
+  const baseUrl = 'https://cevransualti.com';
 
-  // Dinamik hizmet sayfalarımızın slug listesi
   const services = [
     'su-alti-kaynak-kesim',
     'tersane-ve-gemi-destek',

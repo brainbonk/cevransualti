@@ -5,6 +5,6 @@ export default function robots() {
       allow: '/',
       disallow: '/private/',
     },
-    sitemap: 'https://tarikcevran.com/sitemap.xml',
+    sitemap: 'https://cevransualti.com/sitemap.xml',
   }
 }
