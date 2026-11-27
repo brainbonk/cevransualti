@@ -8,6 +8,7 @@ import FloatingCallButton from '@/components/FloatingCallButton';
 import { CONTACT_INFO } from '@/constants/contact';
 import './globals.css';
 import Footer from '@/components/Footer';
+import { Analytics } from '@vercel/analytics/next';
 
 const navLinks = [
   { href: '/acil-hizmetler', label: '🚨 Acil Arama Kurtarma', variant: 'emergency' },
@@ -126,6 +127,8 @@ export default function RootLayout({ children }) {
         <Footer />
 
         <FloatingCallButton />
+
+        <Analytics />
       </body>
     </html>
   );
