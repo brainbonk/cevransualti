@@ -10,7 +10,7 @@ export default function JsonLd() {
       {
         '@type': 'ProfessionalService',
         '@id': `${siteUrl}/#organization`,
-        name: 'Tarık Çevran - 1. Sınıf Sanayi Dalgıcı',
+        name: 'Tarık Çevran | 1. Sınıf Sanayi Dalgıcı ve Su Altı Hizmetleri',
         alternateName: 'Çevran Su Altı Hizmeti',
         url: siteUrl,
         logo: `${siteUrl}/corporate/logo/logo.png`,
