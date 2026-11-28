@@ -18,6 +18,10 @@ export default function JsonLd() {
         description:
           'Endüstriyel su altı çözümleri, tersane ve gemi destek operasyonları, su altı kaynak-kesim, NDT/survey ve 7/24 acil arama-kurtarma destek hizmetleri.',
         telephone: CONTACT_INFO?.phoneNumber || undefined,
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: 'Güre / Edremit / Balıkesir',
+        },
         areaServed: [
           {
             '@type': 'AdministrativeArea',
@@ -26,6 +30,14 @@ export default function JsonLd() {
           {
             '@type': 'AdministrativeArea',
             name: 'Marmara Bölgesi',
+          },
+          {
+            '@type': 'AdministrativeArea',
+            name: 'Akdeniz Bölgesi',
+          },
+          {
+            '@type': 'AdministrativeArea',
+            name: 'Karadeniz Bölgesi',
           },
           {
             '@type': 'Country',
