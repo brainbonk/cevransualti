@@ -17,7 +17,7 @@ export default function ProjectsClient() {
       location: 'Tersan Shipyard / Yalova',
       description: 'Tersane operasyonları kapsamında gerçekleştirilen bu projede; gemi saclarının korozyon durumları, çürümeler ve kritik yapısal kalınlık kayıpları su altı NDT ekipmanlarıyla yerinde tespit edilerek klas kuruluşlarının onayına sunulmuştur.',
       imagePlaceholder: '/images/yalova-ndt-kalinlik olcumleri-yapisal sorvey.jpeg',
-      youtubeId: 'null' //YOUTUBE_VIDEO_ID orn: Kp07VOmXRaI
+      youtubeId: 'o168_TBpS8o'
     },
     {
       id: 2,
@@ -57,7 +57,7 @@ export default function ProjectsClient() {
       location: 'Sahil Tesisleri / Ayvalık',
       description: 'Balıkesir Ayvalık\'ta fırtına nedeniyle hasar gören ve batık durumdaki teknenin su altı kurtarma ve çekim çalışmaları tamamlandı.',
       imagePlaceholder: '/images/ayvalik-batik-tekne.jpeg',
-      youtubeId: 'null' //*
+      youtubeId: 'pyb4KTe_pwE'
     },
     {
       id: 6,
@@ -97,7 +97,7 @@ export default function ProjectsClient() {
       location: 'Ortakent / Bodrum',
       description: 'Denizcilik altyapısı ve bağlama sistemlerinin bakımı kapsamında yürütülen bu çalışmada; yıpranan veya sabitlenmesi gereken metal parçalar, kancalar ve zincir hatları yerinde su altı kaynak teknikleriyle güvenle sağlamlaştırılmıştır.',
       imagePlaceholder: '/images/bodrum-su-alti-kaynak.jpeg',
-      youtubeId: 'null' //*
+      youtubeId: 'PZAS4CiyH8Q' //*
     }
   ];
 
